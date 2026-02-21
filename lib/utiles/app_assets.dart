@@ -1,0 +1,33 @@
+class AppAssets {
+  static const String beingCreative = 'assets/images/svg/being-creative.svg';
+  static const String beingCreativeDark = 'assets/images/svg/being-creative-dark.svg';
+  static const String eventlyLogo = 'assets/images/svg/top_logo.svg';
+  static const String eventlyLogoPng = 'assets/images/logo.png';
+  static const String profilePic = 'assets/images/home/Profile_pic.png';
+  static const String logo = 'assets/images/login/logo.png';
+  static const String darkLogo = 'assets/images/login/dark_logo.png';
+  static const String darkLogoSvg = 'assets/images/login/dark_logo.svg';
+   static const String google = 'assets/images/login/google.png';
+   static const String onboarding1Light = 'assets/images/onboarding/1-light.svg';
+   static const String onboarding2Light = 'assets/images/onboarding/2-light.svg';
+   static const String onboarding3Light = 'assets/images/onboarding/3-light.svg';
+   static const String onboarding1Dark  = 'assets/images/onboarding/1-dark.svg';
+   static const String onboarding2Dark  = 'assets/images/onboarding/2-dark.svg';
+   static const String onboarding3Dark  = 'assets/images/onboarding/3-dark.svg';
+   static const String  birthday = 'assets/images/home/Birthday.png';
+   static const String  bookClub = 'assets/images/home/BookClub.png';
+   static const String  exhibition = 'assets/images/home/Exhibition.png';
+   static const String  meeting = 'assets/images/home/Meeting.png';
+   static const String  sport = 'assets/images/home/Sport.png';
+   static const String  birthdayDark = 'assets/images/home/Birthday_Dark.png';
+   static const String  bookClubDark = 'assets/images/home/BookClub_Dark.png';
+   static const String  exhibitionDark = 'assets/images/home/Exhibition_Dark.png';
+   static const String  meetingDark = 'assets/images/home/Meeting_Dark.png';
+   static const String  sportDark = 'assets/images/home/Sport_Dark.png';
+   static const String  game = 'assets/images/home/game.jpg';
+   static const String  gameDark = 'assets/images/home/game_Dark.png';
+   static const String  workShop = 'assets/images/home/workShop.png';
+   static const String  workShopDark = 'assets/images/home/workShop_Dark.png';
+   static const String  holiday = 'assets/images/home/holiday.png';
+   static const String  holidayDark = 'assets/images/home/holiday_Dark.png';
+}
